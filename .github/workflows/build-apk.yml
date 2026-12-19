@@ -22,6 +22,9 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Extract project files
+        run: unzip -o JarvisAI_PhoneUpload.zip -d .
+
       - name: Build APK
         run: gradle assembleDebug
 
